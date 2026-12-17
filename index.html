@@ -47,38 +47,12 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <!-- Tailwind Configuration -->
+        <!-- Tailwind Configuration -->
     <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Plus Jakarta Sans', 'sans-serif'],
-                        serif: ['Newsreader', 'Georgia', 'serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        brand: {
-                            50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa', 300: '#fdba74',
-                            400: '#fb923c', 500: '#f97316', 600: '#ea580c', 700: '#c2410c',
-                            800: '#9a3412', 900: '#7c2d12', 950: '#431407',
-                        }
-                    },
-                    animation: {
-                        'float': 'float 6s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-8px)' },
-                        }
-                    }
-                }
-            }
-        }
+        tailwind.config = { ... }
     </script>
 
+    <!-- ✅ HANYA SATU STYLE BLOCK -->
     <style>
         .bg-grid-pattern {
             background-size: 32px 32px;
@@ -94,40 +68,7 @@
         ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.3); border-radius: 9999px; }
         ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.5); }
     </style>
-
-    <style>
-        .bg-grid-pattern {
-            background-size: 32px 32px;
-            background-image: linear-gradient(to right, rgba(249, 115, 22, 0.04) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(249, 115, 22, 0.04) 1px, transparent 1px);
-        }
-        .dark .bg-grid-pattern {
-            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-        }
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.3); border-radius: 9999px; }
-        ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.5); }
-    </style>
-</head>
-
-    <style>
-        .bg-grid-pattern {
-            background-size: 32px 32px;
-            background-image: linear-gradient(to right, rgba(249, 115, 22, 0.04) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(249, 115, 22, 0.04) 1px, transparent 1px);
-        }
-        .dark .bg-grid-pattern {
-            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-        }
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.3); border-radius: 9999px; }
-        ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.5); }
-    </style>
-</head>
+</head>   <!-- ✅ HANYA SATU </head> -->
 <body class="bg-stone-50 text-stone-900 dark:bg-[#0d0d0d] dark:text-stone-100 font-sans antialiased selection:bg-brand-500 selection:text-white transition-colors duration-300">
 
     <!-- Background Ambient Glow -->
